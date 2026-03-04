@@ -1,0 +1,7 @@
+selenium == 4.38.0
+robotframework == 7.3.2
+robotframework-seleniumlibrary == 6.8.0
+allure-behave==2.13.2
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-bdd==6.1.1
